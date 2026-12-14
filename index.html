@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDIAN PLAY BOY SERVICE</title>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1156633627251901');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1156633627251901&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(255, 0, 100, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(0, 200, 255, 0.10) 0%, transparent 40%);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 540px;
+      background: linear-gradient(145deg, #111 0%, #1a1a1a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      padding: 36px 26px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255,255,255,0.06);
+    }
+
+    /* LIVE badge top */
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 0, 60, 0.15);
+      border: 1px solid rgba(255, 0, 60, 0.5);
+      color: #ff4d6d;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff2d55;
+      animation: blink 1s infinite;
+    }
+
+    .logo {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 18px;
+      border: 3px solid #ff2d75;
+      box-shadow: 0 0 25px rgba(255, 45, 117, 0.5);
+      display: block;
+      background: #000;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      letter-spacing: 1.5px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ff2d75, #ffb347, #00c8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    /* Stats row */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      flex: 1;
+      min-width: 140px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      padding: 12px 8px;
+    }
+
+    .stat-num {
+      font-size: 1.15rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #00ff88, #00c8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-label {
+      font-size: 0.68rem;
+      color: #888;
+      letter-spacing: 0.5px;
+      margin-top: 3px;
+      text-transform: uppercase;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #ff2d75, transparent);
+      margin: 20px 0;
+    }
+
+    .btn-join {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      margin: 12px 0;
+      border-radius: 14px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, #0088cc, #00aaff);
+      box-shadow: 0 8px 25px rgba(0, 170, 255, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-join:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(0, 170, 255, 0.5);
+    }
+
+    .btn-join.alt {
+      background: linear-gradient(135deg, #ff2d75, #ff5e9a);
+      box-shadow: 0 8px 25px rgba(255, 45, 117, 0.35);
+    }
+
+    .btn-join.alt:hover {
+      box-shadow: 0 12px 35px rgba(255, 45, 117, 0.5);
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .blink { animation: blink 1.2s infinite; }
+    .blink.delay { animation-delay: 0.6s; }
+
+    /* Reviews */
+    .reviews-title {
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      color: #ffb347;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .review {
+      text-align: left;
+      background: rgba(255,255,255,0.035);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+
+    .review-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+
+    .review-name {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #eee;
+    }
+
+    .stars {
+      font-size: 0.78rem;
+      color: #ffcc00;
+      letter-spacing: 1px;
+    }
+
+    .review-text {
+      font-size: 0.78rem;
+      color: #999;
+      line-height: 1.45;
+    }
+
+    /* Agency credit */
+    .agency {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px dashed rgba(255,255,255,0.12);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #fff;
+    }
+
+    .agency span.fire { color: #ff6b00; }
+
+    .agency-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: #00c8ff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .agency-link:hover { text-decoration: underline; }
+
+    .footer-note {
+      font-size: 0.7rem;
+      color: #555;
+      margin-top: 16px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 26px 16px; }
+      h1 { font-size: 1.2rem; }
+      .logo { width: 90px; height: 90px; }
+      .stat-box { min-width: 120px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- LIVE badge -->
+    <div class="live-badge">
+      <span class="live-dot"></span> LIVE • Online Now
+    </div>
+
+    <!-- Logo (direct image link) -->
+    <img
+      class="logo"
+      src="https://i.ibb.co/0yjZ0t30/logo.png"
+      alt="INDIAN PLAY BOY SERVICE Logo"
+      onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';"
+    />
+    <div id="logoFallback" style="display:none; width:110px; height:110px; border-radius:50%; margin:0 auto 18px; border:3px solid #ff2d75; box-shadow:0 0 25px rgba(255,45,117,0.5); background:#111; align-items:center; justify-content:center; font-size:2.2rem; font-weight:800; color:#ff2d75;">PB</div>
+
+    <!-- Heading -->
+    <h1>INDIAN PLAY BOY SERVICE</h1>
+    <p class="subtitle">
+      Premium Service • Verified &amp; Trusted • 18+ Only
+    </p>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-num">10K+</div>
+        <div class="stat-label">Active Members</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">15K+</div>
+        <div class="stat-label">Best Ratings</div>
+      </div>
+    </div>
+
+    <!-- Blinking Telegram Buttons -->
+    <a
+      class="btn-join blink"
+      href="https://t.me/+9eFtDRjWxdpjYmQ1"
+      target="_blank"
+      rel="noopener"
+    >
+      🔥 JOIN TELEGRAM CHANNEL
+    </a>
+
+    <a
+      class="btn-join alt blink delay"
+      href="https://t.me/+9eFtDRjWxdpjYmQ1"
+      target="_blank"
+      rel="noopener"
+    >
+      💎 JOIN NOW — LIMITED SLOTS
+    </a>
+
+    <div class="divider"></div>
+
+    <!-- Reviews -->
+    <div class="reviews-title">⭐ Customer Reviews ⭐</div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Rahul S.</span>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="review-text">Bhai service ekdum top class hai. Time pe aaye, behaviour bhi accha tha. Highly recommended!</p>
+    </div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Amit K.</span>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="review-text">Maine 3 baar book kiya hai, har baar experience 10/10 raha. Telegram channel se instant reply milta hai.</p>
+    </div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Vikas M.</span>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="review-text">Genuine service hai, koi fraud nahi. Payment ke baad hi confirm hota hai. Trust worthy log hain.</p>
+    </div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Deepak R.</span>
+        <span class="stars">★★★★☆</span>
+      </div>
+      <p class="review-text">Pehli baar try kiya tha, thoda nervous tha lekin sab smooth raha. Staff bahut polite hai.</p>
+    </div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Sandeep P.</span>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="review-text">Best service in India. Discreet, clean aur professional. Mai definitely dobara lunga.</p>
+    </div>
+
+    <div class="review">
+      <div class="review-head">
+        <span class="review-name">Rohit T.</span>
+        <span class="stars">★★★★★</span>
+      </div>
+      <p class="review-text">10K+ members hain to obviously service acchi hogi. Maine bhi join kiya, ekdum sahi hai bhai log.</p>
+    </div>
+
+    <!-- Agency credit -->
+    <div class="agency">
+      <span class="fire">🔥</span> Managed by <strong>NR ADD AGENCY</strong>
+      <br />
+      <a class="agency-link" href="https://t.me/+rZA90brDZ5o2OThl" target="_blank" rel="noopener">
+        📩 Contact Agency on Telegram
+      </a>
+    </div>
+
+    <p class="footer-note">
+      All services are for adults (18+) only.
+    </p>
+  </div>
+
+</body>
+</html>
